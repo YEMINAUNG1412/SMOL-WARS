@@ -1,18 +1,18 @@
-\# AI Usage Disclosure
+\#AI Usage Disclosure
 
 
 
-\*\*AI Tool:\*\* OpenAI ChatGPT
+AI Tool: OpenAI (ChatGPT)
 
 
 
-ChatGPT was used extensively throughout the development of SMOL WARS to assist with:
+ChatGPT was used throughout the development of SMOL WARS to assist with:
 
 
 
 \- Game design and brainstorming
 
-\- Python code generation and implementation
+\- Python code modification and implementation
 
 \- Gameplay mechanics and enemy AI
 
@@ -20,7 +20,7 @@ ChatGPT was used extensively throughout the development of SMOL WARS to assist w
 
 \- Graphics and user interface improvements
 
-\- Project documentation
+\- Project documentation and reports analyis
 
 
 
@@ -28,5 +28,5 @@ I determined the game's concept, selected its features, directed its development
 
 
 
-The final project was developed through an iterative process of AI-assisted implementation, testing, feedback, and improvement.
+The final project was developed through a cared process of AI-assisted implementation, testing, feedback, and improvement.
 
