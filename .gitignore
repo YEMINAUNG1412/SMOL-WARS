@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+main_backup*.py
+main_old*.py
+*.zip
+main_backup.py
+main (?).py
+main (??).py
